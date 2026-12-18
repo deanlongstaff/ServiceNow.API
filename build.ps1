@@ -68,7 +68,7 @@ $ChangelogPath = Join-Path $PSScriptRoot 'CHANGELOG.md'
 $RepoUrl = 'https://github.com/deanlongstaff/ServiceNow.API'
 
 # renovate: datasource=nuget depName=Pester
-$PesterMinimum = [version]'5.5.0'
+$PesterMinimum = [version]'6.3.0'
 # renovate: datasource=nuget depName=PSScriptAnalyzer
 $AnalyzerMinimum = [version]'1.21.0'
 # renovate: datasource=nuget depName=platyPS
